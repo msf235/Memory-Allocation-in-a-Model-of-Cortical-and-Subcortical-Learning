@@ -1,4 +1,4 @@
-To produce papers for the plots, first make sure that uv is installed
+To produce plots for the paper, first make sure that uv is installed
 on your system (https://docs.astral.sh/uv/).
 
 Next, from the root directory run
